@@ -1,0 +1,14 @@
+# 機密情報を含むファイル
+github-recovery-codes.txt
+Sec/PWMemo.md
+Sec/Memo(1).md
+Sec/Memo(2).md
+
+# Obsidianの設定ファイル（個人設定）
+.obsidian/workspace*
+.obsidian/workspaces.json
+
+# システムファイル
+.DS_Store
+Thumbs.db
+
